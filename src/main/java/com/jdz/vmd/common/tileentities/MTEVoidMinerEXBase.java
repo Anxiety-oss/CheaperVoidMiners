@@ -94,7 +94,7 @@ public abstract class MTEVoidMinerEXBase<T extends MTEVoidMinerEXBase<T>> extend
             .addInfo(createGasString(EnumChatFormatting.DARK_AQUA, "Xenon", 16))
             .addInfo(createGasString(EnumChatFormatting.BLUE, "Oganesson", 64))
             .addInfo(
-                "Will output " * this.TIER_MULTIPLIER
+                "Will output " + 4 * this.TIER_MULTIPLIERg
                     + " Ores per Second depending on the Dimension it is built in")
             .addInfo("Put the Ore into the input bus to set the Whitelist/Blacklist")
             .addInfo("Use a screwdriver to toggle Whitelist/Blacklist")

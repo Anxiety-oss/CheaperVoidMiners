@@ -1,6 +1,7 @@
 package com.jdz.vmd.common.tileentities;
 
 import com.gtnewhorizon.structurelib.structure.IStructureDefinition;
+
 import gregtech.api.enums.ItemList;
 import gregtech.api.enums.Materials;
 import gregtech.api.enums.VoltageIndex;
@@ -13,7 +14,7 @@ public class MTEVoidMiners {
     public static class VMLV extends MTEVoidMinerEXBase<VMLV> {
 
         public VMLV(int aID, String aName, String aNameRegional) {
-            super(aID, aName, aNameRegional, 4);
+            super(aID, aName, aNameRegional, 16);
         }
 
         public VMLV(String aName, int tier) {
@@ -55,7 +56,7 @@ public class MTEVoidMiners {
     public static class VMHV extends MTEVoidMinerEXBase<VMHV> {
 
         public VMHV(int aID, String aName, String aNameRegional) {
-            super(aID, aName, aNameRegional, 8);
+            super(aID, aName, aNameRegional, 32);
         }
 
         public VMHV(String aName, int tier) {
@@ -97,7 +98,7 @@ public class MTEVoidMiners {
     public static class VMIV extends MTEVoidMinerEXBase<VMIV> {
 
         public VMIV(int aID, String aName, String aNameRegional) {
-            super(aID, aName, aNameRegional, 16);
+            super(aID, aName, aNameRegional, 64);
         }
 
         public VMIV(String aName, int tier) {
